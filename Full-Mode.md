@@ -15,17 +15,17 @@ Basic description of the currently played track and several buttons:
 
 Panels from these tabs are used to populate playlist:
 - SRC > LIB Tab: Your media library as tree.  
-  Contains 'Library Tree' script by WilB (see - link placeholder - for more info).  
+  Contains 'Library Tree' script by WilB (see [link](https://hydrogenaud.io/index.php/topic,110938.0.html) for more info).  
 - SRC > YT Tab: Generates playlist with YouTube tracks.  
-  Contains 'YouTube Track Manager' script by WilB (see - link placeholder - for more info).
+  Contains 'YouTube Track Manager' script by WilB (see [link](https://hydrogenaud.io/index.php/topic,105522.0.html) for more info).
 
 ##### BIO Tab
 
 Information about the artist of the currently played track:
 - Top panel: artist images fetched from Last.FM. Display mode can be configured via right-click menu.  
-  Contains slightly modified 'thumbs' script by marc2003 (- link placeholder ).
+  Contains slightly modified 'thumbs' script by marc2003 ([link](https://github.com/19379/foo-jscript-panel/blob/master/foo_jscript_panel/samples/complete/thumbs.txt)).
 - Bottom panel: artist biography fetched from Last.FM. Language can be configured via right-click menu.  
-  Contains slightly modified 'last.fm bio' script by marc2003 (- link placeholder ).
+  Contains slightly modified 'last.fm bio' script by marc2003 ([link](https://github.com/19379/foo-jscript-panel/blob/master/foo_jscript_panel/samples/complete/last.fm%20bio.txt)).
 
 ##### INF Tab 
 
@@ -40,7 +40,7 @@ Track's lyrics (if available) via foo_uie_lyrics3 component.
 ##### LAST Tab 
 
 User charts from Last.FM profile. Obviously, it needs a valid Last.FM username to function.   
-Contains 'last.fm similar artists - user charts' script by marc2003 (- link placeholder ).
+Contains 'last.fm similar artists - user charts' script by marc2003 ([link](https://github.com/19379/foo-jscript-panel/blob/master/foo_jscript_panel/samples/complete/last.fm%20similar%20artists%20-%20user%20charts.txt)).
 
 #### Right Panel
 
