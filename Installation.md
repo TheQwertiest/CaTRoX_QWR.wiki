@@ -1,10 +1,11 @@
 ## Installation
 
+1. Download [latest release](https://github.com/TheQwertiest/CaTRoX_QWR/releases).
 1. Unzip archive in your foobar2000 user directory: 
    * Portable installation: installation directory
    * Default installation: %AppData%/foobar2000
 1. Download and install all the [required components](#required-components).
-1. (Optional) Download and install all the [optional components](#optional-components)
+1. (Optional) Download and install all the [optional components](#optional-components).
 1. Install additional fonts (these are not optional!):  
    They can be either installed from the included 'fonts' directory or downloaded directly from their homepages:
    * Font Awesome (ttf version): http://fontawesome.io/
@@ -15,7 +16,7 @@
    * Miscelanous > Untick 'Show toolbars'
    * FCL importing exporting > Import... > choose 'themes/CaTRoX/theme.fcl'
 1. Click OK =)
-1. (Optional) Right-click on top of the window (the dark grey part). Frame-style > No border
+1. (Optional) Right-click on top of the window (the dark grey part). Frame-style > No border.
 
 ## Required components
 
