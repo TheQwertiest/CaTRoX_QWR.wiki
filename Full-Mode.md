@@ -24,7 +24,7 @@ Basic description of the currently played track and several buttons:
 Panels from these tabs are used to populate playlist:
 - SRC > LIB Tab: Your media library as tree.  
   Contains Library Tree script by WilB (see - link placeholder - for more info).  
-- SRC > YT Tab: Generates playlist with YouTube tracks.
+- SRC > YT Tab: Generates playlist with YouTube tracks.  
   Contains YouTube Manager script by WilB (see - link placeholder - for more info).
 
 ##### BIO Tab
