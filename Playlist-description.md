@@ -1,4 +1,4 @@
-\- Image Of Playlist with markup Placeholder -  
+![](https://i.imgur.com/JsMs0In.png)
 
 #### Playlist Manager
 
@@ -7,8 +7,6 @@ Displays info about current playlist and can be used to manage playlist with lef
 #### Current Playlist
 
 ##### Group Header
-
-\- Image Of Group Header with markup placeholder -  
 
 Group headers are used to organize tracks in your playlist. They do not change the order of the tracks.  
 
@@ -22,8 +20,8 @@ Header can be expanded/collapsed with CTRL+SHIFT+left-click as well.
 
 ##### Row
 
-\- Image Of Row with markup placeholder -  
+![](https://i.imgur.com/TBHukKN.png)
 
-Rating and play count will be only shown when foo_playcount component is present.
+Rating and play count will only be shown when foo_playcount component is present.
 
-Row's appearance can be changed with right-click menu > Appearance > Row.
+Row appearance can be changed with right-click menu > Appearance > Row.
