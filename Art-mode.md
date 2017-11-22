@@ -1,4 +1,4 @@
-![](https://i.imgur.com/IqMpRT7.png)
+![](https://i.imgur.com/AQMzKNY.png)
 
 Window Media Player inspired mode.  
 
