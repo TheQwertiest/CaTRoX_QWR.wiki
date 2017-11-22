@@ -2,6 +2,7 @@ Welcome to the CaTRoX_QWR wiki!
   
   
 ##### Table of Contents
+* [Home](https://github.com/TheQwertiest/CaTRoX_QWR/wiki)
 * [Installation](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Installation)
 * Features
   * Player Modes
