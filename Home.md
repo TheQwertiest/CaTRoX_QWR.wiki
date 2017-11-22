@@ -1,4 +1,4 @@
-Welcome to the CaTRoX_QWR wiki!
+Welcome to the CaTRoX (QWR Edition) wiki!
   
   
 ##### Table of Contents
