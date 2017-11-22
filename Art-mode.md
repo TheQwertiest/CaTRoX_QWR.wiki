@@ -2,4 +2,4 @@
 
 Window Media Player inspired mode.  
 
-Contains only [Menu](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Menu-panel) and art panel with playback controls that are automatically hidden.
+Contains only Art Panel with playback controls that are automatically hidden.
