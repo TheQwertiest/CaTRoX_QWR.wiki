@@ -1,10 +1,6 @@
-\- Image Of Full Mode Placeholder -
+\- Image Of Full Mode With Panel Marked Up Placeholder -
 
 Full mode is the default mode of the player.
-
-It consists of several parts:
-
-\- Image Of Full Mode With Panel Marked Up Placeholder -
 
 #### Top Panel
 
