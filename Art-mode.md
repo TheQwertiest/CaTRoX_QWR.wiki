@@ -1,4 +1,4 @@
-\- Image Of Art Mode Placeholder -
+![](https://i.imgur.com/IqMpRT7.png)
 
 Window Media Player inspired mode.  
 
