@@ -1,4 +1,4 @@
-\- Image Of Player Mode Placeholder -
+![](https://i.imgur.com/L18fx8h.png)
 
 WinAMP inspired mode.  
 
