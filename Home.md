@@ -8,5 +8,6 @@ Welcome to the CaTRoX_QWR wiki!
     * [Full](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Full-mode)
     * [Playlist](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Playlist-mode)
     * [Art](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Art-mode)
-  * [Playlist](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Playlist-description)
   * [Menu Panel](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Menu-panel)
+  * [Playlist Panel](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Playlist-description)
+
