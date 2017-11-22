@@ -6,10 +6,6 @@ It consists of several parts:
 
 \- Image Of Full Mode With Panel Marked Up Placeholder -
 
-#### Menu Panel
-
-- [Menu](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Menu-panel)
-
 #### Top Panel
 
 Basic description of the currently played track and several buttons:
