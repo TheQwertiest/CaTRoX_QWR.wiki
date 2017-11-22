@@ -3,8 +3,8 @@
 * Features
   * [Dummy page](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Dummy-page)
   * Player modes
-    * Full
-    * Playlist
-    * Art
-  * Playlist
-  * foo_youtube integration
+    * [Full](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Full-mode)
+    * [Playlist](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Playlist-mode)
+    * [Art](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Art-mode)
+  * [Playlist](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Playlist-description)
+  * [foo_youtube integration](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/foo_youtube-description)
