@@ -30,7 +30,7 @@
 
 These components can't be removed without breaking theme in some way.
 
-Theme relies on several extensions added in the modified version of foo_jscript_panel. Theme can work with original foo_jscript_panel (https://github.com/19379/foo-jscript-panel) as well, but some features will be disabled.
+Theme relies on several extensions added in the modified version of foo_jscript_panel. Theme will work with original foo_jscript_panel (https://github.com/19379/foo-jscript-panel), but some features will be disabled.
 
 ## Optional components
 
@@ -38,4 +38,4 @@ Theme relies on several extensions added in the modified version of foo_jscript_
 - foo_utils: http://foosion.foobar2000.org/components/?id=utils
 - foo_scrobble: https://github.com/gix/foo_scrobble/
 
-Some features will be unavailable and disabled if these are not installed. But the theme can function fine without them.
+Some features will be unavailable and disabled if these are not installed. But the theme works fine without them.
