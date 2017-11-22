@@ -16,7 +16,9 @@ Tracks are grouped under one header if their evaluated group query data is the s
 
 Header can be disabled or have it's appearance changed with right-click menu > Appearance > Header.  
 
-It is also possible to hide contained tracks and show only headers via right-click menu > Collapse/Expand. When Collapse/Expand > Auto is selected, all headers will be collapsed except for the one containing currently played track. Header can be expanded/collapsed with CTRL+SHIFT+left-click as well.
+It is also possible to hide contained tracks and show only headers via right-click menu > Collapse/Expand.   
+When Collapse/Expand > Auto is selected, all headers will be collapsed except for the one containing currently played track.   
+Header can be expanded/collapsed with CTRL+SHIFT+left-click as well.
 
 ##### Row
 
