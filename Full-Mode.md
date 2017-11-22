@@ -8,7 +8,7 @@ It consists of several parts:
 
 #### Menu Panel
 
-See \- link placeholder to menu panel description -
+- Menu \- link placeholder to menu panel description -
 
 #### Top Panel
 
@@ -52,7 +52,7 @@ Contains 'last.fm similar artists - user charts' script by marc2003 (- link plac
 
 #### Right Panel
 
-[Playlist](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Playlist-description)
+- [Playlist](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Playlist-description)
 
 #### Bottom Panel
 
