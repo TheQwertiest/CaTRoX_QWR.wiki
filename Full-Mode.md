@@ -8,7 +8,7 @@ It consists of several parts:
 
 #### Menu Panel
 
-- Menu \- link placeholder to menu panel description -
+- [Menu](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Menu-panel)
 
 #### Top Panel
 
