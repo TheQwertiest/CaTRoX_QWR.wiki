@@ -1,6 +1,9 @@
-- Image Of Menu With Markup Placeholder -
+![](https://i.imgur.com/iQIciZI.png)
 
-Aside from providing access to the menu (duh!) Menu panel is used to change window state of the player.
+Menu panel provides means to do the following:
+* Change player mode.
+* Change window state.
+* Access the main menu (duh!).
 
 The window size of the player is preserved upon mode changes, if modded foo_jscript_panel component is used. Otherwise it will reset to the default.
 
