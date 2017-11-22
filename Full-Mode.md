@@ -35,7 +35,7 @@ Information about the currently played or selected track.
 
 ##### LYR Tab 
 
-Track's lyrics, if available, via foo_uie_lyrics3 component.
+Track's lyrics (if available) via foo_uie_lyrics3 component.
 
 ##### LAST Tab 
 
