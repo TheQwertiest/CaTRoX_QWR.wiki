@@ -49,3 +49,8 @@ Track's lyrics, if available, via foo_uie_lyrics3 component.
 
 User charts from Last.FM profile. Obviously, it needs a valid Last.FM username to function.   
 Contains 'last.fm similar artists - user charts' script by marc2003 (- link placeholder ).
+
+#### Bottom Panel
+
+- Spectrum visualization provided by foo_musical_spectrum component. It can be turned off from the seekbar's right-click menu.
+- Media controls. 
