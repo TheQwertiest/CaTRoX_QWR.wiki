@@ -19,7 +19,7 @@
 
 ## Required components
 
- - foo_jscript_panel: modified version of marc2003's component (see below), compiled from https://github.com/TheQwertiest/foo-jscript-panel
+ - foo_jscript_panel: modified version of marc2003's component (see below), compiled from [https://github.com/TheQwertiest/foo-jscript-panel](https://github.com/TheQwertiest/foo-jscript-panel). Supplied with theme release as separate .zip archive.
  - foo_musical_spectrum: http://wiki.hydrogenaud.io/index.php?title=Foobar2000:Components/Musical_Spectrum_(foo_musical_spectrum)
  - foo_uie_lyrics3: https://www.foobar2000.org/components/view/foo_uie_lyrics3
  - foo_uie_panel_splitter: http://wiki.hydrogenaud.io/index.php?title=Foobar2000:Components_0.9/Panel_Stack_Splitter_(foo_uie_panel_splitter)
@@ -29,11 +29,12 @@
 
 These components can't be removed without breaking theme in some way.
 
-Theme is not fully compatible with the original foo_jscript_panel (https://github.com/19379/foo-jscript-panel), since it relies on several extensions added in the modified version.
+Theme relies on several extensions added in the modified version of foo_jscript_panel. Theme can work with original foo_jscript_panel (https://github.com/19379/foo-jscript-panel) as well, but some features will be disabled.
 
 ## Optional components
 
 - foo_playcount: https://www.foobar2000.org/components/view/foo_playcount
 - foo_utils: http://foosion.foobar2000.org/components/?id=utils
+- foo_scrobble: https://github.com/gix/foo_scrobble/
 
-Some features will be unavailable and disabled if these are not installed. But the theme will still work properly without errors.
+Some features will be unavailable and disabled if these are not installed. But the theme can function fine without them.
