@@ -1,4 +1,4 @@
-\- Image Of Full Mode With Panel Marked Up Placeholder -
+![](https://i.imgur.com/o0PZUW2.png)
 
 Full mode is the default mode of the player.
 
