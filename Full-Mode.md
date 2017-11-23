@@ -1,4 +1,4 @@
-![](https://i.imgur.com/o0PZUW2.png)
+![](https://i.imgur.com/EqNKiOf.png)
 
 Full mode is the default mode of the player.
 
