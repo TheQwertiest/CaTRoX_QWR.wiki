@@ -4,6 +4,8 @@
 
 Displays info about current playlist and can be used to manage playlist with left-click menu.
 
+Can also be used to Lock/Unlock playlist (i.e. make it read-only), if [foo_utils](http://foosion.foobar2000.org/components/?id=utils) component is installed.
+
 #### Current Playlist
 
 ##### Group Header
@@ -22,6 +24,6 @@ Header can be expanded/collapsed with CTRL+SHIFT+left-click as well.
 
 ![](https://i.imgur.com/TBHukKN.png)
 
-Rating and play count will only be shown when foo_playcount component is present.
+Rating and play count will only be shown when [foo_playcount](https://www.foobar2000.org/components/view/foo_playcount) component is present.
 
 Row appearance can be changed with right-click menu > Appearance > Row.
