@@ -22,7 +22,7 @@ Header can be expanded/collapsed with CTRL+SHIFT+left-click as well.
 
 #### Row
 
-![](https://i.imgur.com/TBHukKN.png)
+![](https://i.imgur.com/G5CKvuB.png)
 
 Rating and play count will only be shown when [foo_playcount](https://www.foobar2000.org/components/view/foo_playcount) component is present.
 
