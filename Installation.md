@@ -1,12 +1,12 @@
 ## Installation
 
-1. Download [latest release](https://github.com/TheQwertiest/CaTRoX_QWR/releases).
+1. Download the [latest release](https://github.com/TheQwertiest/CaTRoX_QWR/releases).
 1. Unzip archive in your foobar2000 user directory: 
    * Portable installation: installation directory
    * Default installation: %AppData%/foobar2000
 1. Download and install all the [required components](#required-components).
 1. (Optional) Download and install all the [optional components](#optional-components).
-1. Install additional fonts (these are not optional!):  
+1. Install additional fonts:  
    They can be either installed from the included 'fonts' directory or downloaded directly from their homepages:
    * Font Awesome (ttf version): http://fontawesome.io/
    * GuiFx v2 (ttf version): http://blog.guifx.com/2009/04/02/guifx-v2-transport-font/
@@ -20,7 +20,7 @@
 
 ## Required components
 
- - foo_jscript_panel: modified version of marc2003's component (see below), compiled from [https://github.com/TheQwertiest/foo-jscript-panel](https://github.com/TheQwertiest/foo-jscript-panel). Supplied with theme release as separate .zip archive.
+ - foo_jscript_panel: modified version of marc2003's component (see below), compiled from [https://github.com/TheQwertiest/foo-jscript-panel](https://github.com/TheQwertiest/foo-jscript-panel). Supplied with theme release as a separate .zip archive.
  - foo_musical_spectrum: http://wiki.hydrogenaud.io/index.php?title=Foobar2000:Components/Musical_Spectrum_(foo_musical_spectrum)
  - foo_uie_lyrics3: https://www.foobar2000.org/components/view/foo_uie_lyrics3
  - foo_uie_panel_splitter: http://wiki.hydrogenaud.io/index.php?title=Foobar2000:Components_0.9/Panel_Stack_Splitter_(foo_uie_panel_splitter)
