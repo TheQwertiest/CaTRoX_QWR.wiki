@@ -7,3 +7,4 @@
     * [Art](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Art-mode)
   * [Menu Panel](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Menu-panel)
   * [Playlist Panel](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Playlist-panel)
+    * [Hotkeys](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Playlist-Panel#hotkeys)
