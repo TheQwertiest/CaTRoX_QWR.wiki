@@ -1,14 +1,14 @@
 ![](https://i.imgur.com/JsMs0In.png)
 
-#### Playlist Manager
+### Playlist Manager
 
 Displays info about current playlist and can be used to manage playlist with left-click menu.
 
 Can also be used to Lock/Unlock playlist (i.e. make it read-only) if [foo_utils](http://foosion.foobar2000.org/components/?id=utils) component is installed.
 
-#### Current Playlist
+### Current Playlist
 
-##### Group Header
+#### Group Header
 
 Group headers are used to organize tracks in your playlist. They do not change the order of the tracks.  
 
@@ -20,7 +20,7 @@ It is also possible to hide contained tracks and show only headers via right-cli
 When Collapse/Expand > Auto is selected all headers will be collapsed except for the one containing currently played track.   
 Header can be expanded/collapsed with CTRL+SHIFT+left-click as well.
 
-##### Row
+#### Row
 
 ![](https://i.imgur.com/TBHukKN.png)
 
@@ -28,7 +28,7 @@ Rating and play count will only be shown when [foo_playcount](https://www.foobar
 
 Row appearance can be changed with right-click menu > Appearance > Row.
 
-#### Hotkeys
+### Hotkeys
 
 - Basic control: up, down, left-click and etc.
 - Left for 'Collapse Current Header', Right for 'Expand Current Header'.
