@@ -4,7 +4,7 @@
 
 Displays info about current playlist and can be used to manage playlist with left-click menu.
 
-Can also be used to Lock/Unlock playlist (i.e. make it read-only), if [foo_utils](http://foosion.foobar2000.org/components/?id=utils) component is installed.
+Can also be used to Lock/Unlock playlist (i.e. make it read-only) if [foo_utils](http://foosion.foobar2000.org/components/?id=utils) component is installed.
 
 #### Current Playlist
 
@@ -17,7 +17,7 @@ Tracks are grouped under one header if their evaluated group query data is the s
 Header can be disabled or have it's appearance changed with right-click menu > Appearance > Header.  
 
 It is also possible to hide contained tracks and show only headers via right-click menu > Collapse/Expand.   
-When Collapse/Expand > Auto is selected, all headers will be collapsed except for the one containing currently played track.   
+When Collapse/Expand > Auto is selected all headers will be collapsed except for the one containing currently played track.   
 Header can be expanded/collapsed with CTRL+SHIFT+left-click as well.
 
 ##### Row
