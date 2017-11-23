@@ -30,14 +30,14 @@ Row appearance can be changed with right-click menu > Appearance > Row.
 
 #### Hotkeys
 
--  - Basic control: up, down, left-click and etc.
--  - Left for 'Collapse Current Header', Right for 'Expand Current Header'.
--  - CTRL-SHIFT-left-click for 'Collapse/Expand Current Header'.
--  - CTRL-X, CTRL-C, CTRL-V, Delete.
--  - CTRL-A for 'Select All'.
--  - CTRL-N for 'New Playlist'.
--  - CTRL-O for 'Open Folder Containing Selected Item'.
--  - CTRL-F for 'Playlist Search', SHIFT-F for 'Library Search'.
--  - CTRL-M for 'Open Playlist Manager'.
--  - CTRL-Q for 'Add Selected Item to Playback Queue', SHIFT-Q for 'Remove Selected Item from Playback Queue', CTRL-SHIFT-Q for 'Clear Playback Queue'.
--  - F5 for 'Reload Playlist'.
+- Basic control: up, down, left-click and etc.
+- Left for 'Collapse Current Header', Right for 'Expand Current Header'.
+- CTRL-SHIFT-left-click for 'Collapse/Expand Current Header'.
+- CTRL-X, CTRL-C, CTRL-V, Delete.
+- CTRL-A for 'Select All'.
+- CTRL-N for 'New Playlist'.
+- CTRL-O for 'Open Folder Containing Selected Item'.
+- CTRL-F for 'Playlist Search', SHIFT-F for 'Library Search'.
+- CTRL-M for 'Open Playlist Manager'.
+- CTRL-Q for 'Add Selected Item to Playback Queue', SHIFT-Q for 'Remove Selected Item from Playback Queue', CTRL-SHIFT-Q for 'Clear Playback Queue'.
+- F5 for 'Reload Playlist'.
