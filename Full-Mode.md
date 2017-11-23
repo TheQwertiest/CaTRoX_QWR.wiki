@@ -5,7 +5,7 @@ Full mode is the default mode of the player.
 #### Top Panel
 
 Basic description of the currently played track and several buttons:
-- (if foo_scrobble is installed) Toggles Last.FM scrobbling through foo_scrobble component.
+- (if [foo_scrobble](https://github.com/gix/foo_scrobble) is installed) Toggles Last.FM scrobbling through foo_scrobble component.
 - Displays dialog, that is used to search through YouTube.
 - (if currently played track is from YouTube) Toggles display of the window with YouTube video associated with the track.
 
@@ -23,9 +23,9 @@ Panels from these tabs are used to populate playlist:
 
 Information about the artist of the currently played track:
 - Top panel: artist images fetched from Last.FM. Display mode can be configured via right-click menu.  
-  Contains slightly modified 'thumbs' script by marc2003 ([link](https://github.com/19379/foo-jscript-panel/blob/master/foo_jscript_panel/samples/complete/thumbs.txt)).
+  Contains slightly modified ['thumbs'](https://github.com/19379/foo-jscript-panel/blob/master/foo_jscript_panel/samples/complete/thumbs.txt) script by marc2003.
 - Bottom panel: artist biography fetched from Last.FM. Language can be configured via right-click menu.  
-  Contains slightly modified 'last.fm bio' script by marc2003 ([link](https://github.com/19379/foo-jscript-panel/blob/master/foo_jscript_panel/samples/complete/last.fm%20bio.txt)).
+  Contains slightly modified ['last.fm bio'](https://github.com/19379/foo-jscript-panel/blob/master/foo_jscript_panel/samples/complete/last.fm%20bio.txt) script by marc2003.
 
 ##### INF Tab 
 
@@ -40,7 +40,7 @@ Track's lyrics (if available) via foo_uie_lyrics3 component.
 ##### LAST Tab 
 
 User charts from Last.FM profile. Obviously, it needs a valid Last.FM username to function.   
-Contains 'last.fm similar artists - user charts' script by marc2003 ([link](https://github.com/19379/foo-jscript-panel/blob/master/foo_jscript_panel/samples/complete/last.fm%20similar%20artists%20-%20user%20charts.txt)).
+Contains ['last.fm similar artists - user charts'](https://github.com/19379/foo-jscript-panel/blob/master/foo_jscript_panel/samples/complete/last.fm%20similar%20artists%20-%20user%20charts.txt) script by marc2003.
 
 #### Right Panel
 
@@ -48,5 +48,5 @@ Contains 'last.fm similar artists - user charts' script by marc2003 ([link](http
 
 #### Bottom Panel
 
-- Spectrum visualization provided by foo_musical_spectrum component. It can be turned off from the seekbar's right-click menu.
+- Spectrum visualization provided by [foo_musical_spectrum](https://hydrogenaud.io/index.php/topic,97404.msg814844.html) component. It can be turned off from the seekbar's right-click menu.
 - Media controls. 
