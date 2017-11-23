@@ -1,7 +1,7 @@
 Welcome to the CaTRoX (QWR Edition) wiki!
   
   
-##### Table of Contents
+#### Table of Contents
 * [Home](https://github.com/TheQwertiest/CaTRoX_QWR/wiki)
 * [Installation](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Installation)
 * Features
