@@ -32,7 +32,7 @@ Row appearance can be changed with right-click menu > Appearance > Row.
 
 - Basic control: up, down, left-click and etc.
 - Left for 'Collapse Current Header', Right for 'Expand Current Header'.
-- CTRL-SHIFT-left-click for 'Collapse/Expand Current Header'.
+- CTRL-SHIFT-left-click for 'Collapse/Expand Header'.
 - CTRL-X, CTRL-C, CTRL-V, Delete.
 - CTRL-A for 'Select All'.
 - CTRL-N for 'New Playlist'.
