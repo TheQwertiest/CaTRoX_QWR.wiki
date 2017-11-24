@@ -4,7 +4,7 @@
 1. Unzip archive in your foobar2000 user directory: 
    * Portable installation: installation directory
    * Default installation: %AppData%/foobar2000
-1. Download and install all the [required components](#required-components) ([How to install a component](http://wiki.hydrogenaud.io/index.php?title=Foobar2000:How_to_install_a_component)).
+1. Download and install all the [required components](#required-components) (instruction on [how to install a component](http://wiki.hydrogenaud.io/index.php?title=Foobar2000:How_to_install_a_component)).
 1. (Optional) Download and install all the [optional components](#optional-components).
 1. Install additional fonts:  
    They can be either installed from the included 'fonts' directory or downloaded directly from their homepages:
