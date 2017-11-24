@@ -8,8 +8,8 @@
 1. (Optional) Download and install all the [optional components](#optional-components).
 1. Install additional fonts:  
    They can be either installed from the included 'fonts' directory or downloaded directly from their homepages:
-   * Font Awesome (ttf version): http://fontawesome.io/
-   * GuiFx v2 (ttf version): http://blog.guifx.com/2009/04/02/guifx-v2-transport-font/
+   * Font Awesome (ttf version): http://fontawesome.io
+   * GuiFx v2 (ttf version): http://blog.guifx.com/2009/04/02/guifx-v2-transport-font
 1. Launch foobar2000.
 1. Choose Column UI interface.
 1. Display > Columns UI > Main: 
@@ -23,7 +23,7 @@
  - foo_jscript_panel: modified version of marc2003's component (see below), compiled from [https://github.com/TheQwertiest/foo-jscript-panel](https://github.com/TheQwertiest/foo-jscript-panel). Supplied with theme release as a separate .zip archive.
  - foo_musical_spectrum: http://wiki.hydrogenaud.io/index.php?title=Foobar2000:Components/Musical_Spectrum_(foo_musical_spectrum)
  - foo_uie_lyrics3: https://www.foobar2000.org/components/view/foo_uie_lyrics3
- - foo_uie_panel_splitter: http://foo2k.chottu.net/ ([backup link](https://hydrogenaud.io/index.php/topic,114249.0.html))
+ - foo_uie_panel_splitter: http://foo2k.chottu.net ([backup link](https://hydrogenaud.io/index.php/topic,114249.0.html))
  - foo_ui_columns: https://www.foobar2000.org/components/view/foo_ui_columns
  - foo_ui_hacks: http://foobar2000.ru/forum/viewtopic.php?p=44399#p44399
  - foo_youtube: http://fy.3dyd.com/home
@@ -35,7 +35,7 @@ Theme relies on several extensions added in the modified version of foo_jscript_
 ## Optional components
 
 - foo_playcount: https://www.foobar2000.org/components/view/foo_playcount
-- foo_scrobble: https://github.com/gix/foo_scrobble/
+- foo_scrobble: https://github.com/gix/foo_scrobble
 - foo_utils: http://foosion.foobar2000.org/components/?id=utils
 
 Some features will be unavailable and disabled if these are not installed. But the theme works fine without them.
