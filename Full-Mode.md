@@ -44,7 +44,7 @@ Contains ['last.fm similar artists - user charts'](https://github.com/19379/foo-
 
 ### Right Panel
 
-- [Playlist](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Playlist-description)
+- [Playlist](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Playlist-panel)
 
 ### Bottom Panel
 
