@@ -2,4 +2,4 @@
 
 WinAMP inspired mode.  
 
-Contains only [Playlist](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Playlist-description) and playback controls.
+Contains only [Playlist](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Playlist-panel) and playback controls.
