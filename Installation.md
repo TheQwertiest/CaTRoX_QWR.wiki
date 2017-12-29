@@ -26,7 +26,7 @@
  - foo_ui_hacks: http://foobar2000.ru/forum/viewtopic.php?p=44399#p44399
  - foo_youtube: http://fy.3dyd.com/home
 
-These components can't be removed without breaking theme in some way.
+These components can't be removed without breaking the theme in some way.
 
 Theme relies on several extensions added in the modified version of foo_jscript_panel. Theme will work with original foo_jscript_panel (https://github.com/19379/foo-jscript-panel), but some features will be disabled.
 
