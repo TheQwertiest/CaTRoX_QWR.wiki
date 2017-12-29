@@ -36,4 +36,4 @@ Theme relies on several extensions added in the modified version of foo_jscript_
 - foo_scrobble: https://github.com/gix/foo_scrobble
 - foo_utils: http://foosion.foobar2000.org/components/?id=utils
 
-Some features will be unavailable and disabled if these are not installed. But the theme works fine without them.
+Some features will be unavailable and disabled if these are not installed, but theme works fine without them.
