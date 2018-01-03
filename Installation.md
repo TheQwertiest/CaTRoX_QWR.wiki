@@ -28,7 +28,7 @@
 
 These components can't be removed without breaking the theme in some way.
 
-Theme relies on several extensions added in the modified version of foo_jscript_panel. Theme will work with original foo_jscript_panel (https://github.com/19379/foo-jscript-panel), but some features will be disabled.
+Theme relies on several extensions added in the modified version of foo_jscript_panel. Theme will work with original foo_jscript_panel (https://github.com/marc2k3/foo-jscript-panel), but some features will be disabled.
 
 ## Optional components
 
