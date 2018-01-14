@@ -24,7 +24,7 @@
  - foo_uie_panel_splitter: http://foo2k.chottu.net ([backup link](https://hydrogenaud.io/index.php/topic,114249.0.html))
  - foo_ui_columns: https://www.foobar2000.org/components/view/foo_ui_columns
  - foo_ui_hacks: http://foobar2000.ru/forum/viewtopic.php?p=44399#p44399
- - foo_youtube: http://fy.3dyd.com/home
+ - foo_youtube: http://fy.3dyd.com/home   
 
 These components can't be removed without breaking the theme in some way.
 
@@ -33,7 +33,10 @@ Theme relies on several extensions added in the modified version of foo_jscript_
 ## Optional components
 
 - foo_playcount: https://www.foobar2000.org/components/view/foo_playcount
+  - Displays track play count and makes possible to view and set track rating from [Playlist Panel]()https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Playlist-panel#row).  
 - foo_scrobble: https://github.com/gix/foo_scrobble
+  - Last.FM scrobbler. Scrobbling can be toggled from [Top Panel](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Full-mode#top-panel).
 - foo_utils: http://foosion.foobar2000.org/components/?id=utils
+  - Adds ability to make playlist read-only which is accessible from [Playlist Manager](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Playlist-panel#playlist-manager).   
 
-Some features will be unavailable and disabled if these are not installed, but theme works fine without them.
+Features described above will be unavailable and disabled if these components are not installed, but theme will still work fine without them.
