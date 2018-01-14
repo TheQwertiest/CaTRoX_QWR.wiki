@@ -30,8 +30,8 @@ Information about the artist of the currently played track:
 #### INF Tab 
 
 Information about the currently played or selected track.
-- Top panel: album art. It can be configured via right-click menu to cycle through available images and\or to display thumbnails of available art.
-- Bottom panel: tags pulled from the track.  
+- Top panel: album cover. It can be configured via right-click menu to cycle through available images and\or to display thumbnails of available art.
+- Bottom panel: tags pulled from the track. Can be also used to edit metadata values.
 
 #### LYR Tab 
 
