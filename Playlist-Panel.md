@@ -18,7 +18,7 @@ Headers can be disabled or have it's appearance changed with right-click menu > 
 
 It is also possible to hide contained tracks and show only headers via right-click menu > Collapse/Expand.   
 When Collapse/Expand > Auto is selected all headers will be collapsed except for the one containing currently played track.   
-Header can be expanded/collapsed with CTRL+SHIFT+left-click as well.
+Header can be expanded/collapsed with CTRL-SHIFT-left-click as well.
 
 #### Row
 
