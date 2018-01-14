@@ -33,7 +33,7 @@ Theme relies on several extensions added in the modified version of foo_jscript_
 ## Optional components
 
 - foo_playcount: https://www.foobar2000.org/components/view/foo_playcount
-  - Displays track play count and makes possible to view and set track rating from [Playlist Panel]()https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Playlist-panel#row).  
+  - Displays track play count and makes possible to view and set track rating from [Playlist Panel](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Playlist-panel#row).  
 - foo_scrobble: https://github.com/gix/foo_scrobble
   - Last.FM scrobbler. Scrobbling can be toggled from [Top Panel](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Full-mode#top-panel).
 - foo_utils: http://foosion.foobar2000.org/components/?id=utils
