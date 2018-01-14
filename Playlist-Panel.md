@@ -4,7 +4,7 @@
 
 Displays info about current playlist and can be used to manage playlist with left-click menu.
 
-Can also be used to Lock/Unlock playlist (i.e. make it read-only) if [foo_utils](http://foosion.foobar2000.org/components/?id=utils) component is installed.
+Can also be used to Lock/Unlock playlists (i.e. make it read-only) if [foo_utils](http://foosion.foobar2000.org/components/?id=utils) component is installed.
 
 ### Current Playlist
 
