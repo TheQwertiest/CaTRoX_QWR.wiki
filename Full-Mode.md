@@ -23,9 +23,9 @@ Panels from these tabs are used to populate playlist:
 
 Information about the artist of the currently played track:
 - Top panel: artist images fetched from Last.FM. Display mode can be configured via right-click menu.  
-  Contains slightly modified ['thumbs'](https://github.com/19379/foo-jscript-panel/blob/master/foo_jscript_panel/samples/complete/thumbs.txt) script by marc2003.
+  Contains slightly modified ['thumbs'](https://github.com/marc2k3/foo_jscript_panel/blob/master/foo_jscript_panel/samples/complete/thumbs.txt) script by marc2003.
 - Bottom panel: artist biography fetched from Last.FM. Language can be configured via right-click menu.  
-  Contains slightly modified ['last.fm bio'](https://github.com/19379/foo-jscript-panel/blob/master/foo_jscript_panel/samples/complete/last.fm%20bio.txt) script by marc2003.
+  Contains slightly modified ['last.fm bio'](https://github.com/marc2k3/foo_jscript_panel/blob/master/foo_jscript_panel/samples/complete/last.fm%20bio.txt) script by marc2003.
 
 #### INF Tab 
 
@@ -40,7 +40,7 @@ Track's lyrics (if available) via foo_uie_lyrics3 component.
 #### LAST Tab 
 
 User charts from Last.FM profile. Obviously, it needs a valid Last.FM username to function.   
-Contains ['last.fm similar artists - user charts'](https://github.com/19379/foo-jscript-panel/blob/master/foo_jscript_panel/samples/complete/last.fm%20similar%20artists%20-%20user%20charts.txt) script by marc2003.
+Contains ['last.fm similar artists - user charts'](https://github.com/marc2k3/foo_jscript_panel/blob/master/foo_jscript_panel/samples/complete/last.fm%20similar%20artists%20-%20user%20charts.txt) script by marc2003.
 
 ### Right Panel
 
