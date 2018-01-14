@@ -37,6 +37,6 @@ Theme relies on several extensions added in the modified version of foo_jscript_
 - foo_scrobble: https://github.com/gix/foo_scrobble
   - Last.FM scrobbler. Scrobbling can be toggled from [Top Panel](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Full-mode#top-panel).
 - foo_utils: http://foosion.foobar2000.org/components/?id=utils
-  - Adds ability to make playlist read-only which is accessible from [Playlist Manager](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Playlist-panel#playlist-manager).   
+  - Adds ability to make playlists read-only which is accessible from [Playlist Manager](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Playlist-panel#playlist-manager).   
 
 Features described above will be unavailable and disabled if these components are not installed, but theme will still work fine without them.
