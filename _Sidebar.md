@@ -1,6 +1,6 @@
 * [Home](https://github.com/TheQwertiest/CaTRoX_QWR/wiki)
 * [Installation](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Installation)
-* Features
+* Description
   * Player Modes
     * [Full](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Full-mode)
     * [Playlist](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Playlist-mode)
