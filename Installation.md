@@ -1,3 +1,10 @@
+## Prerequisites
+
+ - Windows 7 or later.
+ - Internet Explorer 9 or later.
+ - foobar2000 v1.4 or later.
+ - Desire to improve your fb2k looks!
+
 ## Installation
 
 1. Download the [latest theme release](https://github.com/TheQwertiest/CaTRoX_QWR/releases/latest).
