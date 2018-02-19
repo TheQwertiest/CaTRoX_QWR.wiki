@@ -1,6 +1,6 @@
 ## Installation
 
-1. Download the [latest release](https://github.com/TheQwertiest/CaTRoX_QWR/releases).
+1. Download the [latest release](https://github.com/TheQwertiest/CaTRoX_QWR/releases/latest).
 1. Unzip archive in your foobar2000 installation directory (e.g. X:\foobar2000\themes\CaTRoX).
 1. Download and install all the [required components](#required-components) ([instructions](http://wiki.hydrogenaud.io/index.php?title=Foobar2000:How_to_install_a_component) on how to install a component).
 1. (Optional) Download and install all the [optional components](#optional-components).
@@ -18,7 +18,7 @@
 
 ## Required components
 
- - foo_jscript_panel: modified version of marc2003's component (see note below), compiled from [https://github.com/TheQwertiest/foo-jscript-panel](https://github.com/TheQwertiest/foo-jscript-panel). Supplied with theme release as a separate [.zip archive](https://github.com/TheQwertiest/CaTRoX_QWR/releases/download/v4.1.0/foo_jscript_panel_modded_2.0.2.zip).
+ - foo_jscript_panel: modified version of marc2003's component (see note below), compiled from [https://github.com/TheQwertiest/foo-jscript-panel](https://github.com/TheQwertiest/foo-jscript-panel). Supplied with theme release as a separate [.zip archive](https://github.com/TheQwertiest/CaTRoX_QWR/releases/download/v4.1.1/foo_jscript_panel_modded_2.0.4.zip).
  - foo_musical_spectrum: http://wiki.hydrogenaud.io/index.php?title=Foobar2000:Components/Musical_Spectrum_(foo_musical_spectrum)
  - foo_uie_lyrics3: https://www.foobar2000.org/components/view/foo_uie_lyrics3
  - foo_uie_panel_splitter: http://foo2k.chottu.net ([backup link](https://hydrogenaud.io/index.php/topic,114249.0.html))
