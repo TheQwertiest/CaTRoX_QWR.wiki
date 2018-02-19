@@ -1,6 +1,6 @@
 ## Installation
 
-1. Download the [latest release](https://github.com/TheQwertiest/CaTRoX_QWR/releases/latest).
+1. Download the [latest theme release](https://github.com/TheQwertiest/CaTRoX_QWR/releases/latest).
 1. Unzip archive in your foobar2000 installation directory (e.g. X:\foobar2000\themes\CaTRoX).
 1. Download and install all the [required components](#required-components) ([instructions](http://wiki.hydrogenaud.io/index.php?title=Foobar2000:How_to_install_a_component) on how to install a component).
 1. (Optional) Download and install all the [optional components](#optional-components).
