@@ -2,6 +2,17 @@
 
 Full mode is the default mode of the player.
 
+#### Table of Contents
+- [Top Panel](#top-panel)
+- [Left Panel](#left-panel)
+  - [SRC Tab](#src-tab)
+  - [BIO Tab](#bio-tab)
+  - [INF Tab](#inf-tab)
+  - [LYR Tab](#lyr-tab)
+  - [LAST Tab](#last-tab)
+- [Right Panel](#right-panel)
+- [Bottom Panel](#bottom-panel)
+
 ### Top Panel
 
 Basic description of the currently played track and several buttons:
