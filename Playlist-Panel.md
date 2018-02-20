@@ -7,7 +7,7 @@
     - [Track Grouping](#track-grouping)
   - [Row](#row)
 - [Hotkeys](#hotkeys)
-
+___
 ### Playlist Manager
 
 Displays info about current playlist and can be used to manage playlist with left-click menu.
