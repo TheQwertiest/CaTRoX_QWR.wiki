@@ -12,7 +12,7 @@ Full mode is the default mode of the player.
   - [LAST Tab](#last-tab)
 - [Right Panel](#right-panel)
 - [Bottom Panel](#bottom-panel)
-
+___
 ### Top Panel
 
 Basic description of the currently played track and several buttons:
