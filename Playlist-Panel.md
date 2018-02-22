@@ -32,13 +32,17 @@ Header can be expanded/collapsed with CTRL-SHIFT-left-click as well.
 
 Tracks are grouped under one header if their evaluated grouping query is the same ('%album artist%%album%%discnumber%' by default). 
 
-Grouping query as well as title query, sub-title query and date and CD number visibility flags for **Group Header** can be changed with grouping presets (right-click menu > Grouping). Preset settings are playlist bound, i.e. if you choose 'preset' for 'playlist_name' all the other playlists will remain unchanged. If a playlist does not have a preset bound to it, it will use the default preset.
+Grouping query as well as title query, sub-title query and date and CD number visibility flags for **Group Header** can be changed with grouping presets (right-click menu > Grouping). 
 
 Grouping presets can be added, removed or changed via 'Manage Presets' menu (right-click menu > Grouping > Manage Presets):
 <details><summary>'Manage Presets' menu</summary><p>
 
 ![](https://i.imgur.com/oM6vEp4.png)  
-</p></details>
+</p></details><br/>
+
+Preset settings are playlist bound, i.e. if you choose 'preset_name' for 'playlist_name' all the other playlists will remain unchanged. If a playlist does not have a preset bound to it, it will use the default preset. The changes made to the preset marked as [default] will affect all _unbound_ playlists.
+
+Note: Title query and sub-title query use first track in group for evaluation.
 
 #### Row
 
