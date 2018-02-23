@@ -61,7 +61,7 @@ Row appearance can be changed with right-click menu > Appearance > Row.
 - CTRL-X, CTRL-C, CTRL-V, Delete.
 - CTRL-A for 'Select All'.
 - CTRL-N for 'New Playlist'.
-- CTRL-O for 'Open Folder Containing Selected Item'.
+- SHIFT-O for 'Open Folder Containing Selected Item'.
 - CTRL-F for 'Playlist Search', SHIFT-F for 'Library Search'.
 - CTRL-M for 'Open Playlist Manager'.
 - CTRL-Q for 'Add Selected Item to Playback Queue', SHIFT-Q for 'Remove Selected Item from Playback Queue', CTRL-SHIFT-Q for 'Clear Playback Queue'.
