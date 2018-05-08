@@ -50,6 +50,8 @@ Note: Title query and sub-title query use first track in group for evaluation.
 
 Rating and play count will only be shown when [foo_playcount](https://www.foobar2000.org/components/view/foo_playcount) component is present.
 
+If [foo_enhanced_playcount](https://www.foobar2000.org/components/view/foo_enhanced_playcount) is also installed, then play counter will display maximum between Last.FM scrobble count and local play count. 
+
 Row appearance can be changed with right-click menu > Appearance > Row.
 
 ### Hotkeys
