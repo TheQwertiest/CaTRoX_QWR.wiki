@@ -41,9 +41,11 @@ Theme relies on several extensions added in the modified version of foo_jscript_
 
 - foo_playcount: https://www.foobar2000.org/components/view/foo_playcount
   - Displays track play count and makes possible to view and set track rating from [Playlist Panel](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Playlist-panel#row).  
+- foo_enhanced_playcount: https://www.foobar2000.org/components/view/foo_enhanced_playcount
+  - Changes track play count behavior: it will show maximum between Last.FM scrobbles and local play count. Should be used together with foo_playcount.  
 - foo_scrobble: https://github.com/gix/foo_scrobble
   - Last.FM scrobbler. Scrobbling can be toggled from [Top Panel](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Full-mode#top-panel).
 - foo_utils: http://foosion.foobar2000.org/components/?id=utils
-  - Adds ability to make playlists read-only which is accessible from [Playlist Manager](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Playlist-panel#playlist-manager).   
+  - Adds ability to make playlists read-only, which is accessible from [Playlist Manager](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Playlist-panel#playlist-manager).   
 
 Features described above will be unavailable and disabled if these components are not installed, but the theme will still work fine without them.
