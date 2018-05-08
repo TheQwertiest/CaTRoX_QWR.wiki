@@ -42,7 +42,7 @@ Theme relies on several extensions added in the modified version of foo_jscript_
 - foo_playcount: https://www.foobar2000.org/components/view/foo_playcount
   - Displays track play count and makes possible to view and set track rating from [Playlist Panel](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Playlist-panel#row).  
 - foo_enhanced_playcount: https://www.foobar2000.org/components/view/foo_enhanced_playcount
-  - Changes track play count behavior: it will show maximum between Last.FM scrobbles and local play count. Should be used together with foo_playcount.  
+  - Changes track play count behavior: it will display maximum between Last.FM scrobble count and local play count. Should be used together with foo_playcount.  
 - foo_scrobble: https://github.com/gix/foo_scrobble
   - Last.FM scrobbler. Scrobbling can be toggled from [Top Panel](https://github.com/TheQwertiest/CaTRoX_QWR/wiki/Full-mode#top-panel).
 - foo_utils: http://foosion.foobar2000.org/components/?id=utils
