@@ -25,7 +25,7 @@
 
 ## Required components
 
- - foo_jscript_panel: modified version of marc2003's component (see note below), compiled from [https://github.com/TheQwertiest/foo-jscript-panel](https://github.com/TheQwertiest/foo-jscript-panel). Supplied with theme release as a separate [.zip archive](https://github.com/TheQwertiest/CaTRoX_QWR/releases/download/v4.2.0b/foo_jscript_panel_modded_2.1.0.2.zip).
+ - foo_jscript_panel: modified version of marc2003's component (see note below), compiled from [https://github.com/TheQwertiest/foo-jscript-panel](https://github.com/TheQwertiest/foo-jscript-panel). Supplied with theme release as a separate [.zip archive](https://github.com/TheQwertiest/CaTRoX_QWR/releases/download/v4.3.0/foo_jscript_panel_modded_2.1.4.zip).
  - foo_musical_spectrum: http://wiki.hydrogenaud.io/index.php?title=Foobar2000:Components/Musical_Spectrum_(foo_musical_spectrum)
  - foo_uie_lyrics3: https://www.foobar2000.org/components/view/foo_uie_lyrics3
  - foo_uie_panel_splitter: http://foo2k.chottu.net ([backup link](https://hydrogenaud.io/index.php/topic,114249.0.html))
