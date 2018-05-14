@@ -2,7 +2,7 @@
 
  - Windows 7 or later.
  - Internet Explorer 9 or later.
- - foobar2000 v1.4 beta 11 or later.
+ - foobar2000 v1.3.17 or later.
  - Desire to improve your fb2k looks!
 
 ## Installation
